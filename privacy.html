@@ -23,7 +23,7 @@
 </head>
 <body>
 <h1>카지니어(Cargineer) 개인정보 처리방침</h1>
-<p class="eff">시행일: 2026-08-01 (최종 개정: 2026-08-29 — 차량 문서 항목 추가. 앱 v1.5.0부터 적용)</p>
+<p class="eff">시행일: 2026-08-01 (최종 개정: 2027-01-04 — 앱 잠금, 자동차세 계산기, 통계 항목을 자세히 적고 동기화 오류 번호를 추가. 앱 v2.0.0부터 적용)</p>
 <p class="alt" style="font-size:.9rem"><a href="./privacy.en.html">Read in English</a></p>
 
 <p>카지니어(이하 "앱")는 이용자의 개인정보를 소중히 다룹니다. 이 방침은 앱이 어떤 정보를 다루고, 무엇을 기기에만 보관하며, 무엇을 앱 개선을 위해 수집하는지 설명합니다.</p>
@@ -45,12 +45,14 @@
   <li>정비 기록 및 정비 주기 설정</li>
   <li><strong>차량 문서</strong>(종류(보험·정기검사 등), 만료일, 발급처 이름, 메모) — v1.5.0에서 추가</li>
   <li>앱 설정(테마, 알림, 단위 등)</li>
+  <li>자동차세 계산기에 넣은 배기량과 최초등록 시기</li>
+  <li>앱 잠금 비밀번호(기기의 키체인에만 저장). Face ID·Touch ID의 생체 정보는 앱이 받거나 저장하지 않습니다.</li>
 </ul>
 <p>차량 문서는 <strong>만료일을 알려드리기 위해서만</strong> 쓰입니다. 증권번호·계약 내용 같은 서류 원본이나 사진은 앱이 받지 않습니다.</p>
-<p>기기에서 앱을 삭제하면 위 정보는 함께 삭제됩니다.</p>
+<p>기기에서 앱을 삭제하면 위 정보는 함께 삭제됩니다. 앱 잠금 비밀번호만은 앱을 삭제해도 기기의 키체인에 남을 수 있으며, 앱을 다시 설치해 처음 열 때 지워집니다.</p>
 
 <h3>2-1. iCloud 동기화를 켠 경우 (선택 · 기본 꺼짐)</h3>
-<p>앱 설정 &gt; 동기화에서 <strong>iCloud 동기화</strong>를 켜면 위 정보(차량 사진 포함)가 <strong>이용자 본인의 Apple 계정 iCloud</strong>에 저장되어, 같은 계정으로 로그인한 기기 사이에서 동기화됩니다.</p>
+<p>앱 설정 &gt; 기록 지키기에서 <strong>iCloud 동기화</strong>를 켜면 위 정보(차량 사진 포함)가 <strong>이용자 본인의 Apple 계정 iCloud</strong>에 저장되어, 같은 계정으로 로그인한 기기 사이에서 동기화됩니다.</p>
 <ul>
   <li>저장 위치는 <strong>이용자의 iCloud</strong>이며, 개발자는 이 데이터에 접근할 수 없습니다.</li>
   <li>Apple의 처리에 대해서는 <a href="https://www.apple.com/legal/privacy/">Apple 개인정보 보호 정책</a>을 참고하세요.</li>
@@ -62,8 +64,8 @@
 <p>앱은 Google Firebase를 통해 다음의 <strong>비식별 정보</strong>를 수집합니다.</p>
 <table>
   <tr><th>도구</th><th>수집 정보</th><th>목적</th></tr>
-  <tr><td>Firebase Analytics</td><td>익명 사용 이벤트(화면 조회, 기록 추가 등), 대략적 기기·앱 버전·지역</td><td>기능 사용 파악·개선</td></tr>
-  <tr><td>Firebase Crashlytics</td><td>비정상 종료(크래시) 로그, 기기 모델·OS 버전 등 진단 정보</td><td>오류 수정·안정성 향상</td></tr>
+  <tr><td>Firebase Analytics</td><td>익명 사용 이벤트(예: 화면 조회, 기록 추가, 온보딩 완료), 켜 둔 설정, 등록한 차 대수의 구간, 서류와 위젯을 쓰는지, 표시 단위, 앱을 설치할 때 새로 만들어지는 번호(이용자가 누구인지와 연결하지 않음), 대략적 기기·앱 버전·지역</td><td>기능 사용 파악·개선</td></tr>
+  <tr><td>Firebase Crashlytics</td><td>비정상 종료(크래시) 로그, iCloud 동기화가 실패한 까닭의 번호(기록 내용은 포함하지 않음), 기기 모델·OS 버전 등 진단 정보</td><td>오류 수정·안정성 향상</td></tr>
 </table>
 <ul>
   <li>위 정보에는 <strong>이용자의 이름·이메일·차량 기록 등 개인 식별 정보가 포함되지 않습니다.</strong></li>
@@ -73,14 +75,15 @@
 
 <h2>4. 권한 사용</h2>
 <ul>
-  <li><strong>카메라/사진</strong>: 차량 사진을 등록할 때만 사용합니다. 사진은 기기에 저장되며, iCloud 동기화를 켠 경우 이용자 본인의 iCloud에도 함께 저장됩니다.</li>
+  <li><strong>사진</strong>: 이용자가 고른 차량 사진 한 장만 받습니다. 사진 보관함 전체나 카메라에는 접근하지 않습니다. 사진은 기기에 저장되며, iCloud 동기화를 켠 경우 이용자 본인의 iCloud에도 함께 저장됩니다.</li>
   <li><strong>알림</strong>: 정비 시기를 알려주는 <strong>로컬 알림</strong>에만 사용합니다. 서버 푸시를 사용하지 않으며, 설정에서 끌 수 있습니다.</li>
+  <li><strong>Face ID</strong>: 앱 잠금을 켠 경우 잠금을 풀 때만 사용합니다.</li>
 </ul>
 
 <h2>5. 데이터 보관 및 삭제</h2>
 <ul>
-  <li>기기 내 데이터: 앱에서 삭제하거나 앱을 제거할 때까지 보관됩니다. 설정 &gt; "모든 데이터 삭제"로 언제든 전부 삭제할 수 있습니다.</li>
-  <li>iCloud에 올라간 데이터: 앱의 설정 &gt; "모든 데이터 삭제"로 지우면 동기화된 기기와 iCloud에서도 함께 지워집니다. iOS 설정 &gt; Apple 계정 &gt; iCloud &gt; 저장 공간 관리에서 직접 삭제할 수도 있습니다.</li>
+  <li>기기 내 데이터: 앱에서 삭제하거나 앱을 제거할 때까지 보관됩니다. 설정 &gt; "모든 데이터 지우기"로 언제든 전부 삭제할 수 있습니다. 차량 사진은 "차 고치기"에서 따로 지울 수 있습니다.</li>
+  <li>iCloud에 올라간 데이터: 앱의 설정 &gt; "모든 데이터 지우기"로 지우면 동기화된 기기와 iCloud에서도 함께 지워집니다. iOS 설정 &gt; Apple 계정 &gt; iCloud &gt; 저장 공간 관리에서 직접 삭제할 수도 있습니다.</li>
   <li>진단·사용 통계: Google Firebase의 보관 정책에 따라 처리됩니다.</li>
 </ul>
 
@@ -96,7 +99,7 @@
 <hr>
 
 <h2>English Summary</h2>
-<p><strong>Cargineer — Privacy Policy (Effective 2026-08-01)</strong></p>
-<p>Your vehicle data (vehicles, fuel/maintenance logs, photos) is stored <strong>only on your device</strong> and is never transmitted to any server. The app has no accounts and requires no sign-in. To improve quality, the app collects <strong>anonymous, non-identifiable</strong> usage analytics and crash diagnostics via Google Firebase (Analytics &amp; Crashlytics). No personal data or vehicle records are included, no advertising identifier (IDFA) is used, and no data is sold or shared for advertising. Camera is used only to attach vehicle photos; notifications are local-only. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Contact: <a href="mailto:kwangrok92@naver.com">kwangrok92@naver.com</a></p>
+<p><strong>Cargineer — Privacy Policy (last revised 2027-01-04)</strong></p>
+<p>Your vehicle data (vehicles, fuel/maintenance logs, photos) is stored <strong>on your device</strong> and is never sent to the developer. If you turn on iCloud sync, it is also stored in your own iCloud. The app has no accounts and requires no sign-in. To improve quality, the app collects <strong>anonymous, non-identifiable</strong> usage analytics, crash diagnostics, and the error number when iCloud sync fails, via Google Firebase (Analytics &amp; Crashlytics). No personal data or vehicle records are included, no advertising identifier (IDFA) is used, and no data is sold or shared for advertising. The app receives only the one car photo you choose; notifications are local-only. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Contact: <a href="mailto:kwangrok92@naver.com">kwangrok92@naver.com</a></p>
 </body>
 </html>
