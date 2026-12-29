@@ -53,7 +53,7 @@
 <p>Deleting the app from your device deletes this information with it. The app-lock passcode alone may remain in the device Keychain; it is erased the first time you open the app after installing it again.</p>
 
 <h3>2-1. If you turn on iCloud sync (optional, off by default)</h3>
-<p>When you turn on <strong>iCloud sync</strong> in Settings → Your records, the information above (including vehicle photos) is stored in <strong>your own Apple Account's iCloud</strong> and synced across devices signed in to that account.</p>
+<p>When you turn on <strong>iCloud sync</strong> in Settings → Your records, the vehicle, fuel, service, and document records above (including service intervals and vehicle photos) are stored in <strong>your own Apple Account's iCloud</strong> and synced across devices signed in to that account. App settings, the values you enter in the car tax calculator, and the app-lock passcode are not synced.</p>
 <ul>
   <li>It lives in <strong>your iCloud</strong>; the developer cannot access it.</li>
   <li>For Apple's handling, see <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
@@ -68,7 +68,7 @@
   <tbody>
     <tr>
       <td>Firebase Analytics</td>
-      <td>Anonymous usage events (e.g. screen views, record added, onboarding completed), which settings are on, a range for the number of cars, whether documents and widgets are used, display units, a number created when the app is installed (not linked to who you are), approximate device / app version / region</td>
+      <td>Anonymous usage events (e.g. screen views, record added, onboarding completed), which settings are on, a range for the number of cars, whether documents and widgets are used, display units, two numbers that are not linked to who you are (one created when the app is installed, and the identifier iOS gives each developer, called IDFV, which changes when you remove all of this developer's apps), device language, approximate device / app version / region</td>
       <td>Understanding which features are used, to improve them</td>
     </tr>
     <tr>
@@ -87,7 +87,7 @@
 <h2>4. Permissions</h2>
 <ul>
   <li><strong>Photos</strong>: the app receives only the one photo you choose for a car. It does not access your photo library or the camera. The photo is stored on your device, and — if iCloud sync is on — in your own iCloud.</li>
-  <li><strong>Notifications</strong>: used only for <strong>local</strong> service reminders. Notifications are generated on your device — no server push is involved. You can turn them off in Settings.</li>
+  <li><strong>Notifications</strong>: used only for <strong>local</strong> reminders about service and expiring documents. Notifications are generated on your device — no server push is involved. You can turn them off in Settings.</li>
   <li><strong>Face ID</strong>: used only to unlock the app, if you turn on app lock.</li>
 </ul>
 
