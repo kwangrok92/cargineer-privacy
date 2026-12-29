@@ -24,7 +24,7 @@
 </head>
 <body>
 <h1>Cargineer Privacy Policy</h1>
-<p class="eff">Effective: 2026-08-09 (last revised 2026-08-29 — added vehicle documents; applies from app v1.5.0)</p>
+<p class="eff">Effective: 2026-08-09 (last revised 2026-12-30 — app lock, car tax calculator and statistics described in more detail, iCloud sync error number added; applies from app v2.0.0)</p>
 <p class="alt"><a href="./privacy.html">한국어로 보기</a></p>
 
 <p>Cargineer ("the app") takes your privacy seriously. This policy explains what the app handles, what stays on your device, and what it collects to improve the app.</p>
@@ -46,12 +46,14 @@
   <li>Service logs and service interval settings</li>
   <li><strong>Vehicle documents</strong> (type such as insurance or inspection, expiry date, issuer name, notes) — added in v1.5.0</li>
   <li>App settings (theme, notifications, units, currency)</li>
+  <li>The engine size and first registration you enter in the Korea car tax calculator</li>
+  <li>The app-lock passcode (kept only in the device Keychain). The app never receives or stores Face ID or Touch ID data.</li>
 </ul>
 <p>Vehicle documents are used <strong>only to remind you before they expire</strong>. The app never takes the documents themselves — no policy numbers, no contract details, no scans or photos.</p>
-<p>Deleting the app from your device deletes this information with it.</p>
+<p>Deleting the app from your device deletes this information with it. The app-lock passcode alone may remain in the device Keychain; it is erased the first time you open the app after installing it again.</p>
 
 <h3>2-1. If you turn on iCloud sync (optional, off by default)</h3>
-<p>When you turn on <strong>iCloud sync</strong> in Settings → Sync, the information above (including vehicle photos) is stored in <strong>your own Apple Account's iCloud</strong> and synced across devices signed in to that account.</p>
+<p>When you turn on <strong>iCloud sync</strong> in Settings → Your records, the vehicle, fuel, service, and document records above (including service intervals and vehicle photos) are stored in <strong>your own Apple Account's iCloud</strong> and synced across devices signed in to that account. App settings, the values you enter in the car tax calculator, and the app-lock passcode are not synced.</p>
 <ul>
   <li>It lives in <strong>your iCloud</strong>; the developer cannot access it.</li>
   <li>For Apple's handling, see <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
@@ -66,12 +68,12 @@
   <tbody>
     <tr>
       <td>Firebase Analytics</td>
-      <td>Anonymous usage events (e.g. screen views, record added, onboarding completed), approximate device / app version / region</td>
+      <td>Anonymous usage events (e.g. screen views, record added, onboarding completed), which settings are on, a range for the number of cars, whether documents and widgets are used, display units, two numbers that are not linked to who you are (one created when the app is installed, and the identifier iOS gives each developer, called IDFV, which changes when you remove all of this developer's apps), device language, approximate device / app version / region</td>
       <td>Understanding which features are used, to improve them</td>
     </tr>
     <tr>
       <td>Firebase Crashlytics</td>
-      <td>Crash logs and diagnostics such as device model and OS version</td>
+      <td>Crash logs, the error number when iCloud sync fails (never the contents of a record), and diagnostics such as device model and OS version</td>
       <td>Finding and fixing errors to improve stability</td>
     </tr>
   </tbody>
@@ -84,13 +86,14 @@
 
 <h2>4. Permissions</h2>
 <ul>
-  <li><strong>Camera / Photos</strong>: used only to attach a photo to a vehicle. Photos are stored on your device, and — if iCloud sync is on — in your own iCloud.</li>
-  <li><strong>Notifications</strong>: used only for <strong>local</strong> service reminders. Notifications are generated on your device — no server push is involved. You can turn them off in Settings.</li>
+  <li><strong>Photos</strong>: the app receives only the one photo you choose for a car. It does not access your photo library or the camera. The photo is stored on your device, and — if iCloud sync is on — in your own iCloud.</li>
+  <li><strong>Notifications</strong>: used only for <strong>local</strong> reminders about service and expiring documents. Notifications are generated on your device — no server push is involved. You can turn them off in Settings.</li>
+  <li><strong>Face ID</strong>: used only to unlock the app, if you turn on app lock.</li>
 </ul>
 
 <h2>5. Retention and deletion</h2>
 <ul>
-  <li>On-device data: kept until you delete it in the app or remove the app. Settings → "Delete all data" removes everything at any time.</li>
+  <li>On-device data: kept until you delete it in the app or remove the app. Settings → "Delete all data" removes everything at any time. A car photo can be removed on its own in "Edit car".</li>
   <li>Data in iCloud: deleting it with "Delete all data" in the app also removes it from your synced devices and iCloud. You can also delete it in iOS Settings → your Apple Account → iCloud → Manage Storage.</li>
   <li>Diagnostics and usage statistics: handled according to Google Firebase's retention policy.</li>
 </ul>
